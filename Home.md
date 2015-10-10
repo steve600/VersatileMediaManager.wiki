@@ -10,6 +10,8 @@ Informations about the structure of the the project and general Information:
 
 ## Prism-Regions
 
+Here is more specifically described as the main dilaog is constructed and which Prism-Regions exits:
+
 [Prism-Regions](https://github.com/steve600/VersatileMediaManager/wiki/Prism-Regions)
 
 
