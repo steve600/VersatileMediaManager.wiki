@@ -1,4 +1,4 @@
-Welcome to the VersatileMediaManager wiki!
+# Welcome to the VersatileMediaManager wiki!
 
 Universal Media Manager is an application for different media sources like Kodi, a PVR (like VU+ or Dreambox), local harddisk and others. Here you will find additional Information about the project structure and implementation details.
 
