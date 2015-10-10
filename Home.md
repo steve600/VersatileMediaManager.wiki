@@ -6,7 +6,11 @@ Informations about the structure of the the project and general Information:
 
 [General Project Structure](https://github.com/steve600/VersatileMediaManager/wiki/General-project-structure)
 
-## PRISM-Modules
+## Prism-Modules
+
+Some implementation details about the Prism modules:
+
+[Prism-Modules](https://github.com/steve600/VersatileMediaManager/wiki/Prism-Modules)
 
 ## Prism-Regions
 
